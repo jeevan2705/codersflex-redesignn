@@ -4,7 +4,6 @@ hamburger.addEventListener("click", () => {
   navLinks.classList.toggle("active");
 });
 
-// Testimonial carousel
 let testimonials = document.querySelectorAll(".testimonial");
 let index = 0;
 setInterval(() => {
@@ -13,7 +12,6 @@ setInterval(() => {
   testimonials[index].classList.add("active");
 }, 4000);
 
-// Smooth scroll
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   anchor.addEventListener("click", function (e) {
     e.preventDefault();
